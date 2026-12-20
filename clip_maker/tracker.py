@@ -37,7 +37,8 @@ SEQ_LEN = 9  # number of frames the model sees at once
 
 DEFAULT_MODEL_URL = (
     "https://raw.githubusercontent.com/asigatchov/"
-    "fast-volleyball-tracking-inference/master/models/"
+    "fast-volleyball-tracking-inference/"
+    "cf5a7622a88efe4ab0ca759ae240a13de19e3faa/models/"
     "VballNetV1_seq9_grayscale_330_h288_w512.onnx"
 )
 DEFAULT_MODEL_NAME = "VballNetV1_seq9_grayscale_330_h288_w512.onnx"
